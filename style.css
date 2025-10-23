@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+main {
+  width: 100%;
+}
+main #patterns {
+  width: 100%;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+main #patterns .pattern {
+  width: 100%;
+}
+main #patterns .pattern .pattern-box {
+  width: 100%;
+}
+main #patterns .pattern:nth-child(1) .pattern-box {
+  aspect-ratio: 1/1;
+  margin-top: 1rem;
+  border: 2px solid burlywood;
+  background-image: conic-gradient(black 0 25%, white 25% 50%, black 50% 75%, white 75% 100%);
+  background-size: 2rem 2rem;
+}
+main #patterns .pattern:nth-child(2) .pattern-box {
+  aspect-ratio: 1/1;
+  margin-top: 1rem;
+  border: 2px solid burlywood;
+  background-color: #1e1e1e;
+  background-image: linear-gradient(teal 0.5rem, transparent 0), linear-gradient(90deg, teal 0.5rem, transparent 0);
+  background-size: 2rem 2rem;
+  background-position: center;
+}
+main #patterns .pattern:nth-child(3) .pattern-box {
+  aspect-ratio: 1/1;
+  margin-top: 1rem;
+  border: 2px solid burlywood;
+  background-color: #1e1e1e;
+  background-image: radial-gradient(circle, transparent 0.7rem, #1e1e1e 0.7rem), linear-gradient(teal 0.5rem, transparent 0), linear-gradient(90deg, teal 0.5rem, transparent 0);
+  background-size: 2rem 2rem;
+  background-position: 3.25rem 3.25rem, 0 0, 0 0;
+}
+main #patterns .pattern:nth-child(4) .pattern-box {
+  aspect-ratio: 1/1;
+  margin-top: 1rem;
+  border: 2px solid burlywood;
+  background-color: #1e1e1e;
+  background-image: radial-gradient(circle at 100% 50%, transparent 1rem, #a1b1c1 1rem 1.5rem, transparent 1.5rem), radial-gradient(circle at 0% 50%, transparent 1rem, #a1b1c1 1rem 1.5rem, transparent 1.5rem);
+  background-size: 3rem 5rem;
+  background-position: 0 0, 0 2.5rem;
+}/*# sourceMappingURL=style.css.map */
